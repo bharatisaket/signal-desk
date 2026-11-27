@@ -59,11 +59,11 @@ body = f'''<div class="wrap">
  <p class="lede">An agentic system built on Claude. Give it your ICP, your product briefs and your target list; it works through your own GTM tools and gives every account manager one to three moves each Monday, with a person approving every step.</p>
  <p class="disc">{E(seller["disclaimer"])} The seller here, {E(seller["name"])}, sells {E(seller["what"][0].lower()+seller["what"][1:])} Data frozen at the run on {E(team["data_run"])}. No personal data is stored; drafts are addressed to roles, not people.</p>
  <div class="row">{vbtn("mk","Hear the marketer's Monday brief",dur("mk"))}<button class="btn primary" data-v="mk">Open the marketer view</button><button class="btn" data-v="am">Open the account manager view</button>{f'<a class="btn" href="{E(repo)}" target="_blank" rel="noopener">Code and Claude skills ↗</a>' if repo else ''}</div></header>
-{f'<figure class="film"><video controls preload="metadata" playsinline {f"poster=\"{E(poster)}\"" if poster else ""} src="{E(film)}"></video><figcaption>The 1:45 film: from a stale list to actionable moves. AI voice; real companies, public sources.</figcaption></figure>' if film else ''}
+{f'<figure class="film"><video controls preload="metadata" playsinline {f"poster=\"{E(poster)}\"" if poster else ""} src="{E(film)}"></video><figcaption>The 1:38 film: from a stale list to actionable moves. AI voice; real companies, public sources.</figcaption></figure>' if film else ''}
  <ol class="funnel" aria-label="This week's run">
   <li><b>{len(accs["raw_list"])}</b><span class="fl">rows in</span><span class="fx">the target list as handed over</span></li>
   <li><b>{len(A)}</b><span class="fl">real targets</span><span class="fx">{len(accs["hygiene"])} rows merged or removed, with evidence</span></li>
-  <li><b>{len(A)-n["hold"]}</b><span class="fl">ranked</span><span class="fx">{n["hold"]} held: deals still in limbo</span></li>
+  <li><b>{len(A)-n["hold"]}</b><span class="fl">ranked</span><span class="fx">{n["hold"]} held: deals not settled yet</span></li>
   <li><b>{n["act"]+n["engage"]}</b><span class="fl">in focus</span><span class="fx">{n["act"]} Act now + {n["engage"]} Engage</span></li>
   <li><b>{len(moves)}</b><span class="fl">moves handed over</span><span class="fx">{" · ".join(f"{a['name'].split(' ')[0]} {sum(1 for m in moves if m['am']==a['id'])}" for a in team["ams"])}</span></li></ol>
  <div class="personas"><button class="persona" data-v="mk"><span class="lab">For the field marketer</span><b>Decide where to focus, approve list changes, pick programmes, see follow-through</b><span class="go">Open the marketer view →</span></button>
@@ -83,7 +83,7 @@ body = f'''<div class="wrap">
   <p class="note">Drafts may only use each offer's approved claims. Not allowed: {E(", ".join(seller.get("not_allowed",[])).lower())}.</p></div></div></section>
  <section style="display:flex;flex-direction:column;gap:12px"><h2>Guardrails</h2><ul class="guard">
   <li><b>Every fact has a date and a source</b>Click any signal to open where it came from.</li>
-  <li><b>It knows when to hold back</b>If a deal is in limbo or takeover talks aren't final, the desk says wait.</li>
+  <li><b>It knows when to hold back</b>If a deal isn't settled yet, the desk says wait.</li>
   <li><b>Nothing is sent automatically</b>Drafts are checked against content rules and copied by a person.</li>
   <li><b>No personal data</b>Drafts are addressed to roles. No names, emails or phone numbers are stored.</li>
   <li><b>One written scoring policy</b>Weights are visible, versioned and owned by marketing.</li></ul></section>

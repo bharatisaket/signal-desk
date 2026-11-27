@@ -79,37 +79,29 @@ Every fact links to its source.
 Every decision belongs to a person.
 
 21
-00:01:09,988 --> 00:01:11,686
-And it knows when to hold back.
+00:01:09,988 --> 00:01:12,957
+And when a deal isn't settled yet, it tells you to wait.
 
 22
-00:01:11,916 --> 00:01:15,315
-ABB's robotics sale just hit a wall in China.
-
-23
-00:01:15,445 --> 00:01:20,304
-Until it's clear what's being sold, there's nothing to pitch. So the desk says: wait.
-
-24
-00:01:21,084 --> 00:01:22,535
+00:01:13,737 --> 00:01:15,188
 And you can make it yours.
 
-25
-00:01:22,715 --> 00:01:26,329
+23
+00:01:15,368 --> 00:01:18,982
 Give it your ideal customer profile, and your product briefs.
 
-26
-00:01:26,509 --> 00:01:30,075
+24
+00:01:19,162 --> 00:01:22,728
 Connect your CRM and Clay, and it runs on your own list.
 
-27
-00:01:30,855 --> 00:01:32,366
+25
+00:01:23,508 --> 00:01:25,019
 Lists don't win accounts.
 
-28
-00:01:32,746 --> 00:01:37,085
+26
+00:01:25,399 --> 00:01:29,738
 Account managers do, when they know why to call, who to call, and what to say.
 
-29
-00:01:37,565 --> 00:01:41,224
+27
+00:01:30,218 --> 00:01:33,877
 Signal Desk. Turn your target list into actionable moves.

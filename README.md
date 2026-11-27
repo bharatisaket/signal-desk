@@ -94,7 +94,7 @@ docs/data-format.md  field-by-field reference
 ## Guardrails
 
 - **Every fact has a date and a source.** Click any signal to open it.
-- **It knows when to hold back.** If a deal is in limbo or takeover talks aren't final, the desk says wait.
+- **It knows when to hold back.** If a deal isn't settled yet, the desk says wait.
 - **Nothing is sent automatically.** Drafts are checked against content rules and copied by a person.
 - **No personal data.** Roles, not names. No emails or phone numbers.
 - **One visible policy.** Weights and thresholds are versioned in `data/policy.json`.
