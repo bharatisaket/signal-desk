@@ -1,0 +1,68 @@
+{
+  "name": "Halvane Networks · European industrials",
+  "summary": "Multi-site European industrial and manufacturing groups going through a publicly announced change of shape.",
+  "regions": [
+    "UK and Ireland",
+    "DACH",
+    "Nordics",
+    "Benelux",
+    "France",
+    "Italy"
+  ],
+  "industries": [
+    "Industrial manufacturing",
+    "Automotive components",
+    "Chemicals and coatings",
+    "Medical technology",
+    "Paper, packaging and forests",
+    "Aerospace"
+  ],
+  "size": {
+    "min_employees": 5000,
+    "min_sites": 20,
+    "note": "Plants, warehouses and offices in several countries"
+  },
+  "fit_signals": [
+    {
+      "type": "Spin-off or demerger",
+      "strength": "strong",
+      "why": "A new company needs its own network and security, on a deadline."
+    },
+    {
+      "type": "Merger or acquisition",
+      "strength": "strong",
+      "why": "Two networks must work as one from day one."
+    },
+    {
+      "type": "Division sale",
+      "strength": "strong",
+      "why": "Shared services must be unwound for the part that leaves."
+    },
+    {
+      "type": "Site closures or new plants",
+      "strength": "moderate",
+      "why": "Circuits and contracts must follow the footprint."
+    },
+    {
+      "type": "Cost programme",
+      "strength": "moderate",
+      "why": "Network contracts come into scope for savings."
+    }
+  ],
+  "exclusions": [
+    "Telecoms operators and network vendors (competitors or partners)",
+    "Companies with fewer than 20 sites",
+    "Public bodies in a formal tender: hold until it is decided"
+  ],
+  "hold_conditions": [
+    "Takeover talks not yet final",
+    "A deal in limbo: blocked or being renegotiated",
+    "Formal tender in progress"
+  ],
+  "buying_roles": [
+    "Head of IT infrastructure",
+    "Network and connectivity lead",
+    "Separation or integration programme office",
+    "CIO or CISO (security-led conversations)"
+  ]
+}

@@ -1,0 +1,115 @@
+1
+00:00:00,600 --> 00:00:02,140
+Are you a B2B marketer?
+
+2
+00:00:02,370 --> 00:00:05,239
+Your target list goes out to sales every quarter.
+
+3
+00:00:05,419 --> 00:00:08,349
+And your account managers still can't get traction.
+
+4
+00:00:08,929 --> 00:00:10,449
+A list names companies.
+
+5
+00:00:10,579 --> 00:00:13,849
+It doesn't say why now, who to talk to, or what to say.
+
+6
+00:00:14,579 --> 00:00:15,929
+And lists go stale.
+
+7
+00:00:16,158 --> 00:00:21,324
+In this list of nineteen European industrial companies, seven rows needed fixing.
+
+8
+00:00:21,654 --> 00:00:22,832
+One duplicate.
+
+9
+00:00:22,962 --> 00:00:25,198
+Four that belong under another account.
+
+10
+00:00:25,328 --> 00:00:27,635
+And two businesses that have already left.
+
+11
+00:00:28,415 --> 00:00:31,075
+Meanwhile, the moments that matter slip by.
+
+12
+00:00:31,455 --> 00:00:34,807
+In just over a week, Schaeffler announced five site closures.
+
+13
+00:00:34,937 --> 00:00:37,718
+Siemens Healthineers set out two separations.
+
+14
+00:00:37,848 --> 00:00:40,812
+And SKF set the date for its automotive spin-off.
+
+15
+00:00:41,142 --> 00:00:44,772
+Each one changes a network. Each one is a reason to call.
+
+16
+00:00:46,452 --> 00:00:49,512
+Meet Signal Desk: an agent, built on Claude.
+
+17
+00:00:49,742 --> 00:00:56,192
+Every Monday, it cleans your list, finds dated public signals, and ranks every account on fit and timing.
+
+18
+00:00:56,472 --> 00:01:04,757
+Then it gives each account manager one to three moves: the reason, the questions to ask, and a draft email, checked before anyone sends it.
+
+19
+00:01:05,537 --> 00:01:07,370
+Every fact links to its source.
+
+20
+00:01:07,550 --> 00:01:09,658
+Every decision belongs to a person.
+
+21
+00:01:09,988 --> 00:01:11,686
+And it knows when to hold back.
+
+22
+00:01:11,916 --> 00:01:15,315
+ABB's robotics sale just hit a wall in China.
+
+23
+00:01:15,445 --> 00:01:20,304
+Until it's clear what's being sold, there's nothing to pitch. So the desk says: wait.
+
+24
+00:01:21,084 --> 00:01:22,535
+And you can make it yours.
+
+25
+00:01:22,715 --> 00:01:26,329
+Give it your ideal customer profile, and your product briefs.
+
+26
+00:01:26,509 --> 00:01:30,075
+Connect your CRM and Clay, and it runs on your own list.
+
+27
+00:01:30,855 --> 00:01:32,366
+Lists don't win accounts.
+
+28
+00:01:32,746 --> 00:01:37,085
+Account managers do, when they know why to call, who to call, and what to say.
+
+29
+00:01:37,565 --> 00:01:41,224
+Signal Desk. Turn your target list into actionable moves.

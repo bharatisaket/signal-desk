@@ -1,0 +1,88 @@
+{
+  "name": "Halvane Networks",
+  "disclaimer": "Halvane Networks is a fictional company invented for this demo. The target companies are real; every signal about them comes from the public source linked beside it.",
+  "what": "Managed enterprise networking for multi-site companies: SD-WAN, secure access (SASE) and site connectivity.",
+  "region": "Europe",
+  "industry": "Industrials and manufacturing",
+  "offers": [
+    {
+      "id": "separate",
+      "name": "Halvane Separate",
+      "does": "Network separation for spin-offs and carve-outs: stand up the new company's WAN, internet and security, and exit transitional services on time",
+      "triggers": [
+        "spin-off",
+        "demerger",
+        "carve-out",
+        "division sale"
+      ],
+      "pain": "The new company shares the parent's network on day one and must stand alone before the transitional services end.",
+      "approved_claims": [
+        "Site-by-site cutover, no big-bang migration",
+        "Temporary 5G or satellite links while fixed lines are ordered",
+        "One plan for separation and the new company's security edge"
+      ]
+    },
+    {
+      "id": "integrate",
+      "name": "Halvane Integrate",
+      "does": "Merge two companies' networks after a merger: day-one connectivity, one SD-WAN overlay, one security policy",
+      "triggers": [
+        "merger",
+        "acquisition",
+        "joint venture"
+      ],
+      "pain": "Two networks, two security policies and two sets of contracts, with the business expecting to work as one from day one.",
+      "approved_claims": [
+        "A short day-one list of what must connect, agreed before completion",
+        "Phased convergence over the following year"
+      ]
+    },
+    {
+      "id": "sites",
+      "name": "Halvane Sites",
+      "does": "Fast site turn-up and turn-down: new plants, closures and consolidations, with 5G or satellite backup until fixed lines arrive",
+      "triggers": [
+        "plant closure",
+        "new plant",
+        "site consolidation"
+      ],
+      "pain": "Circuits and contracts outlive closed sites; new sites wait months for fixed lines.",
+      "approved_claims": [
+        "Temporary 5G or satellite links while fixed lines are ordered"
+      ]
+    },
+    {
+      "id": "secure",
+      "name": "Halvane Secure Access",
+      "does": "One secure access edge (SASE) for offices, plants and remote users, including access to factory systems",
+      "triggers": [
+        "new company",
+        "integration",
+        "security programme"
+      ],
+      "pain": "Security is rebuilt site by site whenever the company changes shape.",
+      "approved_claims": [
+        "One security edge for offices, plants and remote users"
+      ]
+    },
+    {
+      "id": "optimise",
+      "name": "Halvane Optimise",
+      "does": "A WAN cost reset: rationalise circuits, carriers and contracts during a cost programme",
+      "triggers": [
+        "cost programme",
+        "restructuring",
+        "savings target"
+      ],
+      "pain": "Savings targets are set at group level while network contracts renew on autopilot.",
+      "approved_claims": [
+        "A no-cost review mapping site changes to network contracts"
+      ]
+    }
+  ],
+  "not_allowed": [
+    "Named customer references",
+    "Guaranteed timelines or savings",
+    "Price claims"
+  ]
+}

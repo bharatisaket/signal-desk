@@ -1,0 +1,13 @@
+{
+  "marketer": {"name": "Maya (demo)", "role": "Field marketing, Europe"},
+  "ams": [
+    {"id": "alex", "name": "Alex (demo)", "patch": "DACH and Nordics"},
+    {"id": "sam", "name": "Sam (demo)", "patch": "UK, Benelux and France"}
+  ],
+  "region": "Europe",
+  "industry": "industrials and manufacturing",
+  "week": "w/c 30 November 2026",
+  "data_run": "Fri 27 Nov 2026",
+  "next_brief": "Mon 7 Dec",
+  "author": "Saket Bharati"
+}

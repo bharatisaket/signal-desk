@@ -1,0 +1,29 @@
+{
+ "moves": [
+  {"id":"m-skf","acc":"skf","am":"alex","n":1,"title":"Offer a day-one network separation checklist to SKF Vertevo's IT lead",
+   "why":"SKF Vertevo lists on 1 Dec 2026; a new listed company must stand its network up alone.",
+   "draft":{"to":"Head of IT Infrastructure, SKF Vertevo","subject":"Day one for SKF Vertevo's network",
+    "body":"Hello [first name],\n\nCongratulations on SKF Vertevo's listing on 1 December.\n\nA spin-off usually keeps sharing the parent's network for a while under transitional arrangements, then has to stand up its own WAN, internet and security before those arrangements end, without disturbing production at the plants.\n\nWe've put together a one-page checklist of what to separate first, what can safely wait, and how to avoid a big-bang cutover across sites.\n\nWould it be useful if I sent it over?\n\nBest regards,\n[your name]\nHalvane Networks"}},
+  {"id":"m-healthineers","acc":"healthineers","am":"alex","n":2,"title":"Share a sequencing view on Healthineers' two separations",
+   "why":"Full separation from Siemens in 2027, then diagnostics carved out as Olyrian Diagnostics by mid-2028.",
+   "draft":{"to":"Separation programme, IT infrastructure, Siemens Healthineers","subject":"Two separations, one network plan",
+    "body":"Hello [first name],\n\nWith full separation from Siemens planned for 2027 and the diagnostics carve-out by mid-2028, Healthineers is about to separate its network twice in quick succession.\n\nThe order matters: if the first separation is designed with the second in mind, diagnostics can leave on a network built for it, instead of being carved out of a freshly merged one.\n\nWe've written a short note on sequencing back-to-back separations in regulated environments. Would a 30-minute conversation on it be useful?\n\nBest regards,\n[your name]\nHalvane Networks"}},
+  {"id":"m-schaeffler","acc":"schaeffler","am":"alex","n":3,"title":"Offer Schaeffler a review of network contracts tied to the site changes",
+   "why":"Five site closures and changes at 16 locations through 2028; circuits often outlive the sites.",
+   "draft":{"to":"IT Infrastructure and Procurement, Schaeffler","subject":"Making sure the network follows the site plan",
+    "body":"Hello [first name],\n\nI read about the changes to Schaeffler's European footprint through 2028.\n\nIn programmes like this, network circuits and contracts are easy to miss: lines to closing sites keep billing, while sites taking on more work wait for upgrades.\n\nWe offer a short, no-cost review that maps each site change to the network contracts and capacity it affects, so the network follows the plan rather than lagging behind it.\n\nWould that be useful for your team?\n\nBest regards,\n[your name]\nHalvane Networks"}},
+  {"id":"m-akzonobel","acc":"akzonobel","am":"sam","n":1,"title":"Ask AkzoNobel's integration office what must connect on day one with Axalta",
+   "why":"The merger with Axalta is expected to close in late 2026 to early 2027; two networks must work as one.",
+   "draft":{"to":"Integration Management Office, AkzoNobel","subject":"Day one for the combined coatings group",
+    "body":"Hello [first name],\n\nWith the Axalta merger expected to close between late 2026 and early 2027, I imagine day-one planning is well under way.\n\nFor the network, day one is usually about a short list: which sites and systems must reach each other, and under which security rules, while the two estates are combined over the following year.\n\nWe've helped merging manufacturers draw up that list. Would a short conversation before completion be useful?\n\nBest regards,\n[your name]\nHalvane Networks"}},
+  {"id":"m-smiths","acc":"smiths","am":"sam","n":2,"title":"Offer Smiths Group a right-sizing view after its two disposals",
+   "why":"Smiths Detection and Smiths Interconnect have been sold; shared services and contracts may still reflect the old group.",
+   "draft":{"to":"Group IT, Smiths Group","subject":"A network sized for today's Smiths",
+    "body":"Hello [first name],\n\nCongratulations on completing the Smiths Detection sale.\n\nAfter disposals like this, divisions that have left often keep using shared IT for a while, and network contracts stay sized for the larger group.\n\nWe've put together a short guide to unwinding shared network services and resizing contracts once the transitional period ends.\n\nWould it be helpful if I sent it across?\n\nBest regards,\n[your name]\nHalvane Networks"}}
+ ],
+ "programmes": [
+  {"id":"p-sep","name":"Day one after a spin-off","what":"A small roundtable and checklist for IT leaders standing up a newly separated company's network.","covers":["skf","healthineers","continental","stora-enso","abb","smiths"],"offer":"separate"},
+  {"id":"p-int","name":"Two networks, one company","what":"A day-one connectivity playbook for merging manufacturers.","covers":["akzonobel","airbus"],"offer":"integrate"},
+  {"id":"p-foot","name":"The network follows the footprint","what":"A no-cost review that maps site changes to network contracts and capacity.","covers":["schaeffler","basf","upm"],"offer":"optimise"}
+ ]
+}

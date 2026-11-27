@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "weights": {
+    "fit": 0.45,
+    "timing": 0.4,
+    "reach": 0.15
+  },
+  "stages": [
+    {
+      "id": "act",
+      "label": "Act now",
+      "rule": "priority >= 68 and a strong signal in the last 90 days"
+    },
+    {
+      "id": "engage",
+      "label": "Engage",
+      "rule": "priority >= 60"
+    },
+    {
+      "id": "nurture",
+      "label": "Nurture",
+      "rule": "everything else that is a valid target"
+    }
+  ],
+  "hold_rule": "Hold all outreach while takeover talks are not final, while a deal is blocked or being renegotiated, or while a formal tender is running.",
+  "signal_half_life_days": 120,
+  "definitions": {
+    "fit": "How much the company's situation matches a problem one of our offers solves (0-100).",
+    "timing": "How recent and how strong the trigger is (0-100). Signals lose half their weight every 120 days.",
+    "reach": "Whether there is a realistic route in: a natural first conversation, a public finance agenda (0-100)."
+  }
+}
